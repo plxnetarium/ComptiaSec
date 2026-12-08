@@ -11,38 +11,38 @@
 ## To-do
 - [ ] Download the SY0-701 objectives PDF into `plan/`
 - [ ] Book the exam (Pearson VUE)
-- [ ] Take the 20-question diagnostic
+- [x] Take the 20-question diagnostic: 9/20 (45%), see [quizzes/2026-12-08-diagnostic.md](quizzes/2026-12-08-diagnostic.md)
 - [ ] Set up Anki deck (tag cards by objective, e.g. `1.2`)
 
 ## Study tracker
 
 **Status:** Not started → Learning → Practicing → Reviewed → Mastered
-**Confidence:** N/A, Low, Medium, High. A topic is marked Mastered only when quiz results show it, not because it feels understood.
+**Confidence:** N/A, Low, Medium, High. A topic is marked Mastered only when quiz results show it, not because it feels understood. Confidence below comes from the diagnostic: one or two questions per topic, so treat it as a rough starting point.
 
 ### Domain 1 — General Security Concepts (12%)
 | Obj | Topic | Status | Confidence | Last quiz |
 |---|---|---|---|---|
-| 1.1 | Types of security controls | Not started | N/A | |
+| 1.1 | Types of security controls | Not started | Low | Diag 0/1 |
 | 1.2 | Fundamental security concepts | Not started | N/A | |
 | 1.3 | Change management | Not started | N/A | |
-| 1.4 | Cryptographic solutions | Not started | N/A | |
+| 1.4 | Cryptographic solutions | Not started | Low | Diag 1/2 (hashing ✓, OCSP ?) |
 
 ### Domain 2 — Threats, Vulnerabilities and Mitigations (22%)
 | Obj | Topic | Status | Confidence | Last quiz |
 |---|---|---|---|---|
 | 2.1 | Threat actors and motivations | Not started | N/A | |
-| 2.2 | Threat vectors and attack surfaces | Not started | N/A | |
-| 2.3 | Types of vulnerabilities | Not started | N/A | |
-| 2.4 | Indicators of malicious activity | Not started | N/A | |
+| 2.2 | Threat vectors and attack surfaces | Not started | Low | Diag 0/1 |
+| 2.3 | Types of vulnerabilities | Not started | Medium | Diag 1/1 |
+| 2.4 | Indicators of malicious activity | Not started | Low | Diag 1/2 (spraying ✗) |
 | 2.5 | Mitigation techniques | Not started | N/A | |
 
 ### Domain 3 — Security Architecture (18%)
 | Obj | Topic | Status | Confidence | Last quiz |
 |---|---|---|---|---|
-| 3.1 | Architecture models | Not started | N/A | |
-| 3.2 | Securing enterprise infrastructure | Not started | N/A | |
-| 3.3 | Data protection | Not started | N/A | |
-| 3.4 | Resilience and recovery | Not started | N/A | |
+| 3.1 | Architecture models | Not started | Medium | Diag 1/1 |
+| 3.2 | Securing enterprise infrastructure | Not started | Low | Diag 0/1 |
+| 3.3 | Data protection | Not started | Medium | Diag 1/1 |
+| 3.4 | Resilience and recovery | Not started | Low | Diag 0/1 |
 
 ### Domain 4 — Security Operations (28%)
 | Obj | Topic | Status | Confidence | Last quiz |
@@ -51,20 +51,20 @@
 | 4.2 | Hardware, software and data asset management | Not started | N/A | |
 | 4.3 | Vulnerability management | Not started | N/A | |
 | 4.4 | Alerting and monitoring | Not started | N/A | |
-| 4.5 | Enhancing enterprise security capabilities | Not started | N/A | |
-| 4.6 | Identity and access management | Not started | N/A | |
+| 4.5 | Enhancing enterprise security capabilities | Not started | Low | Diag 1/2 (firewall ✓, DMARC ?) |
+| 4.6 | Identity and access management | Not started | Medium | Diag 1/1 |
 | 4.7 | Automation and orchestration | Not started | N/A | |
-| 4.8 | Incident response | Not started | N/A | |
+| 4.8 | Incident response | Not started | Low | Diag 1/2 (volatility ✗) |
 | 4.9 | Data sources for investigations | Not started | N/A | |
 
 ### Domain 5 — Security Program Management and Oversight (20%)
 | Obj | Topic | Status | Confidence | Last quiz |
 |---|---|---|---|---|
-| 5.1 | Security governance | Not started | N/A | |
-| 5.2 | Risk management | Not started | N/A | |
+| 5.1 | Security governance | Not started | Low | Diag 0/1 |
+| 5.2 | Risk management | Not started | Low | Diag 0/2 |
 | 5.3 | Third-party risk | Not started | N/A | |
 | 5.4 | Security compliance | Not started | N/A | |
-| 5.5 | Audits and assessments | Not started | N/A | |
+| 5.5 | Audits and assessments | Not started | Medium | Diag 1/1 |
 | 5.6 | Security awareness | Not started | N/A | |
 
 ## Folders

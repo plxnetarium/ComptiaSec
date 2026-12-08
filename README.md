@@ -27,7 +27,7 @@ The full per-objective tracker is in [comptiasecurityplus/README.md](comptiasecu
 
 | Date | Test | Score | Notes |
 |---|---|---|---|
-| — | Diagnostic (20 questions) | — | Not taken yet |
+| 8 Dec 2026 | [Diagnostic (20 questions)](comptiasecurityplus/quizzes/2026-12-08-diagnostic.md) | 9/20 (45%) | Baseline before studying. D1 1/3 · D2 2/4 · D3 2/4 · D4 3/5 · D5 1/4 |
 
 ---
 
