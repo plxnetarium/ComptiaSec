@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Exam** | SY0-701, Sun 10 Jan 2027 (not booked yet) |
-| **Plan** | [30-Day Study Plan](plan/Security+%2030-Day%20Study%20Plan.pdf) — 23 study days, Sun–Thu |
+| **Plan** | [30-Day Study Plan](plan/Security+30-DayStudyPlan.md) — 23 study days, Sun–Thu |
 | **Current day** | Day 1 (Tue 8 Dec): setup, 1.1, 1.2 |
 | **Pass mark** | 750 / 900 · up to 90 questions · 90 minutes |
 | **Practice exam target** | 85%+ on three timed exams |
